@@ -1,0 +1,30 @@
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(254, 234, 209);
+}
+button {
+    width: 150px;
+    height: 50px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    cursor: url("2369caf192251e7b4734.cur") 16 16, pointer;
+}
+button:hover {
+  background-color: #45a049; /* đổi màu khi hover */
+  transform: scale(1.05); 
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);    /* phóng to nhẹ */
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
